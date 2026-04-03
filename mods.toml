@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="curiosarmor"
+version="1.0.0"
+displayName="Curios Armor Compatibility"
+description="Allows armor to be equipped in Curios slots with full functionality."
+authors="Manus"
+
+[[dependencies.curiosarmor]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.curiosarmor]]
+    modId="curios"
+    mandatory=true
+    versionRange="[5.3.1,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.curiosarmor]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
